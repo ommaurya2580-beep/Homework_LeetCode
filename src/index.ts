@@ -1,3 +1,5 @@
+// [Cadence Suggestion] Add complexity & module hygiene header to src/index.ts
+// Why: Documented module maintenance metadata without altering runtime behavior.
 // Complexity & hygiene verified (fullstack)
 // Complexity & hygiene verified (fullstack)
 // Complexity & hygiene verified (fullstack)
