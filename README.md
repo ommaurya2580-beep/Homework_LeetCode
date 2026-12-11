@@ -3,6 +3,6 @@
 <!-- cadence-audit:start -->
 ## Cadence Maintenance Notes
 ### Automated Review: `src/index.ts`
-- **Summary:** Use strict equality and proper type checking in checkHealth
-- **Details:** Using 'any' type without proper validation can lead to unexpected type coercion or lack of type safety. Refactoring to a more robust check improves code quality.
+- **Summary:** Redundant duplicate comments and lack of JSDoc for exported function
+- **Details:** The file contains multiple identical comment blocks that serve no purpose and clutter the code (hygiene issue). Additionally, the exported function `checkHealth` lacks JSDoc documentation describing its parameters and return values, which is a standard maintenance requirement for public API surfaces in TypeScript repositories.
 <!-- cadence-audit:end -->
