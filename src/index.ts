@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Identified redundant type annotation in src/index.ts.
-// Why: The parameter 'val' is explicitly typed as 'any', which negates TypeScript's type safety. This allows unintended inputs to be passed to 'checkHealth', leading to potential runtime errors or logic flaws if non-boolean values are processed elsewhere. The duplicate comment header suggests lack of version control hygiene, but the critical code defect is the unsafe typing of the input parameter.
+// [Cadence Suggestion] Replace unsafe 'any' type annotation with strict 'boolean' to enforce type safety and prevent runtime logic errors.
+// Why: Using 'any' disables TypeScript compiler checks, allowing invalid inputs (e.g., strings, numbers, objects) to be passed. While the current logic 'val === true' is safe against type coercion, it is semantically misleading and fragile. If the logic changes to '!!val' or similar, 'any' would introduce subtle bugs. Strict typing ensures only boolean values are accepted at compile time.
 export function checkHealth(val: any) {
   const status = val === true;
   return status;
