@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Fix unsafe 'any' type annotation by replacing it with strict 'boolean'
-// Why: Using 'any' disables TypeScript compiler checks, allowing invalid inputs to be passed. Replacing it with 'boolean' enforces type safety and prevents potential runtime logic errors.
+// [Cadence Suggestion] No static bugs found in src/index.ts
+// Why: Static AST rule scan found no safe code defect to modify; configure GROQ_API_KEY or GEMINI_API_KEY for AI semantic fixes.
 export function checkHealth(val: any) {
   const status = val === true;
   return status;
