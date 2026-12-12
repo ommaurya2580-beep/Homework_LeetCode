@@ -1,5 +1,5 @@
-// [Cadence Suggestion] The function uses the 'any' type and relies on strict boolean equality, which is both non-idiomatic and semantically restrictive for health checks that may return truthy strings or numbers.
-// Why: The parameter is typed as 'any', bypassing TypeScript safety. The logic `val === true` only returns `true` if the input is strictly the boolean `true`. Standard health checks often return strings like 'OK' or 'healthy', or numbers like 1, which are truthy but will fail this check. To align with the suggestion in the comment and handle standard truthy evaluations, the type should be refined (e.g., to a union or generic) and the logic updated to use standard truthiness or specific expected values if strictness is required, but 'true' alone is a bug for general API responses.
+// [Cadence Suggestion] checkHealth uses === true, breaking standard truthy API responses (e.g., 'OK', 1) and uses unsafe 'any' typing.
+// Why: Using strict boolean equality for health checks is incorrect because many services return truthy non-boolean values to indicate success. Additionally, using 'any' bypasses TypeScript type safety.
 export function checkHealth(val: any) {
   const status = val === true;
   return status;
