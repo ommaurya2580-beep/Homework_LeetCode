@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Missing parameter type safety and implicit return type in checkHealth function
-// Why: The function parameter uses `any` which allows any type to be passed, providing no type safety. The comparison `val === true` should be explicitly typed as a boolean parameter to prevent accidental non-boolean inputs. Additionally, the return type is implicit and should be explicit for better documentation and maintainability.
+// [Cadence Suggestion] Fix missing parameter type safety and implicit return type in checkHealth function
+// Why: The function parameter uses `any` which lacks type safety. Using an explicit `boolean` type and return type improves code reliability, prevents unintended inputs, and enhances maintainability.
 export function checkHealth(val: any) {
   const status = val === true;
   return status;
