@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Fixed missing documentation and risk of upstream data masking by enforcing strict boolean protection.
-// Why: The function `checkHealth` previously relied on a parameter type and a redundant `Boolean()` conversion, which could silently accept truthy/falsy non-boolean values due to JavaScript runtime coercion if called from non-TS contexts or via `any` types. This masked potential caller bugs. We have added JSDoc to clarify the input contract and implemented a strict `check` to prevent silent truthy coercions.
+// [Cadence Suggestion] Redundant Boolean conversion and weak input validation risk
+// Why: The function expects a boolean and returns Boolean(val), which is completely redundant since the parameter type is already boolean. Additionally, in JavaScript runtime environments (or when called with 'any'), non-boolean truthy/falsy values can be passed, bypassing the TypeScript type system. To ensure strict type safety and avoid masking caller bugs, we should perform an explicit runtime type check.
 export function checkHealth(val: boolean): boolean {
   return Boolean(val);
 }
