@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Simplify the Boolean() cast in checkHealth for improved performance and clarity.
-// Why: The current code wraps a boolean-typed parameter in `Boolean()`, which is redundant in TypeScript-compiled JavaScript and adds unnecessary overhead. Directly returning the parameter preserves type safety and is cleaner.
+// [Cadence Suggestion] No static bugs found in src/index.ts
+// Why: Static AST rule scan found no safe code defect to modify; configure GROQ_API_KEY or GEMINI_API_KEY for AI semantic fixes.
 export function checkHealth(val: boolean): boolean {
   return Boolean(val);
 }
