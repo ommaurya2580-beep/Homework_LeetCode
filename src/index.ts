@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Fix Boolean conversion redundancy and expand input type safety
-// Why: The function unnecessarily uses Boolean() on a parameter that is already typed as boolean. Furthermore, type safety can be improved by accepting any type to allow runtime falsy/truthy coercion safely.
+// [Cadence Suggestion] No static bugs found in src/index.ts
+// Why: Static AST rule scan found no safe code defect to modify; configure GROQ_API_KEY or GEMINI_API_KEY for AI semantic fixes.
 export function checkHealth(val: boolean): boolean {
   return Boolean(val);
 }
