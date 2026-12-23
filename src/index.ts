@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Add missing JSDoc documentation to the exported `checkHealth` function.
-// Why: The `checkHealth` function is part of the public API and lacks documentation to describe its behavior, parameters, and return value, which violates best practices for maintainable code.
+// [Cadence Suggestion] Missing JSDoc documentation for exported function `checkHealth`
+// Why: The `checkHealth` function is exported as part of the public API but lacks JSDoc to describe its purpose, parameters, and return value, which hinders maintainability and discoverability.
 export function checkHealth(val: boolean): boolean {
   return Boolean(val);
 }
