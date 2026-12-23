@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Added missing JSDoc documentation for the exported function `checkHealth`.
-// Why: The function `checkHealth` is part of the public API but lacked JSDoc comments, which is a maintainability and discoverability issue. Adding documentation ensures that developers understand the function's purpose, parameters, and return type.
+// [Cadence Suggestion] The implementation uses `Boolean(val)` which coerces any truthy value to `true`. Given the strict `boolean` type signature, this risks masking type errors or logic bugs where non-boolean truthy values are passed, failing to uphold the strict contract of a boolean health check.
+// Why: In a strict TypeScript environment, the parameter is typed as `boolean`, but `Boolean(val)` allows for unexpected truthy coercion if the input is not strictly a boolean (e.g., if the type system is bypassed or if there is a logic error upstream). For a 'health check' returning a boolean, the operation should be strict. More critically, casting a boolean to a boolean via `Boolean()` is redundant and obscures intent. If the input is strictly `boolean`, `return val;` is sufficient and more explicit. If the input could be 'boolean-like' (e.g., from a library that returns 1/0), the type signature is wrong, but fixing the implementation to strictly enforce boolean semantics is safer for a health check which usually expects a definitive true/false state, not a generic 'is truthy' check.
 export function checkHealth(val: boolean): boolean {
   return Boolean(val);
 }
