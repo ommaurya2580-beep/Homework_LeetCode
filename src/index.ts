@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Redundant `Boolean(val)` coercion in `checkHealth` obscures the strict boolean contract and masks potential type bypasses.
-// Why: The function signature guarantees a `boolean` input. Using `Boolean(val)` introduces unnecessary coercion logic that is semantically redundant for a typed boolean and fails to uphold strict type safety. If non-boolean truthy values are accidentally passed due to upstream type bypasses or mistakes, this function silently coerces them instead of failing loudly or returning the definitive state expected by a strict health check. Directly returning `val` is more explicit, performant, and aligned with the strict type contract.
+// [Cadence Suggestion] Redundant Boolean coercion in checkHealth
+// Why: The function signature explicitly types the input as a boolean. Wrapping it in `Boolean(val)` is semantically redundant in a strict TypeScript environment, masks potential type violations from untyped callers, and fails to uphold the strict type contract by silently coercing rather than failing loudly or reflecting the actual type state. Directly returning the value is clearer, strictly type-safe, and avoids unnecessary function call overhead.
 export function checkHealth(val: boolean): boolean {
   return Boolean(val);
 }
