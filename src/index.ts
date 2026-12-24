@@ -1,5 +1,5 @@
-// [Cadence Suggestion] No static bugs found in src/index.ts
-// Why: Static AST rule scan found no safe code defect to modify; configure GROQ_API_KEY or GEMINI_API_KEY for AI semantic fixes.
+// [Cadence Suggestion] Missing JSDoc for public API function
+// Why: The exported function 'checkHealth' lacks documentation explaining its purpose, parameters, and return value, which can confuse consumers of the package and hampers IDE autocomplete and API discoverability.
 export function checkHealth(val: boolean): boolean {
   return Boolean(val);
 }
