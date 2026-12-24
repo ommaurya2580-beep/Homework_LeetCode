@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Missing JSDoc for public API function
-// Why: The exported function 'checkHealth' lacks documentation explaining its purpose, parameters, and return value, which can confuse consumers of the package and hampers IDE autocomplete and API discoverability.
+// [Cadence Suggestion] Add missing JSDoc documentation to the public API function 'checkHealth'.
+// Why: The exported function 'checkHealth' lacks JSDoc comments explaining its purpose, parameters, and return value, which hampers IDE autocomplete and API discoverability for package consumers.
 export function checkHealth(val: boolean): boolean {
   return Boolean(val);
 }
