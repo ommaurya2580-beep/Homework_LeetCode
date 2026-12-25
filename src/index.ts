@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Add missing JSDoc documentation to 'checkHealth'
-// Why: The exported function 'checkHealth' lacks JSDoc comments explaining its purpose, parameters, and return value, which hampers IDE autocomplete and API discoverability for package consumers.
+// [Cadence Suggestion] Exported function 'checkHealth' lacks JSDoc documentation for signature, parameters, and return value.
+// Why: Missing JSDoc annotations reduce API discoverability and IDE autocomplete quality for consumers of this TypeScript module, despite the parameter and return type being defined.
 export function checkHealth(val: boolean): boolean {
   return Boolean(val);
 }
