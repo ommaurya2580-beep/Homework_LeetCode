@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Lack of JSDoc for exported function 'checkHealth'
-// Why: Missing JSDoc annotations limit API discoverability and IDE support. The function signature implies a specific utility, but there is no description of its exact purpose or edge case behavior (e.g., if it is intended to handle strings as well as booleans).
+// [Cadence Suggestion] Missing JSDoc for exported `checkHealth` function
+// Why: The exported function `checkHealth` lacks JSDoc annotations, which limits API discoverability and IDE support. Adding documentation clarifies its purpose and expected behavior, especially regarding edge cases.
 export function checkHealth(val: boolean): boolean {
   return Boolean(val);
 }
