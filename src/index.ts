@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Missing JSDoc documentation for exported function 'checkHealth'
-// Why: The function 'checkHealth' is a public API surface (exported function) and lacks JSDoc documentation. This hinders API discoverability and IDE intellisense for downstream consumers. Adding JSDoc improves type inference documentation and generates proper API docs if tooling is configured.
+// [Cadence Suggestion] Missing JSDoc documentation for exported function 'checkHealth' aids API discoverability and IDE intellisense.
+// Why: Adding JSDoc to a public API improves developer experience by providing clear semantics and improving automatic documentation generation.
 export function checkHealth(val: boolean): boolean {
   return Boolean(val);
 }
