@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Missing JSDoc documentation for checkHealth
-// Why: The public function `checkHealth` lacks JSDoc comments, which reduces readability and prevents IDEs from providing accurate autocomplete and type hints for developers using this module.
+// [Cadence Suggestion] No static bugs found in src/index.ts
+// Why: Static AST rule scan found no safe code defect to modify; configure GROQ_API_KEY or GEMINI_API_KEY for AI semantic fixes.
 export function checkHealth(val: boolean): boolean {
   return Boolean(val);
 }
