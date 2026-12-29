@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Fix strict boolean type safety in checkHealth
-// Why: The function parameter is typed as boolean, but in JavaScript/TypeScript passing numbers or other truthy values is permitted at runtime. While Boolean(val) coerces it, if strict type enforcement or guard is expected, we should explicitly check the type to prevent misuse.
+// [Cadence Suggestion] Inefficient boolean coercion in checkHealth function
+// Why: The function uses Boolean(val) to convert the parameter, which is redundant when the parameter is already guaranteed to be a boolean type. This is an unnecessary operation that adds code complexity without providing any value. Additionally, the function doesn't provide any real value since it simply returns its boolean input.
 export function checkHealth(val: boolean): boolean {
   return Boolean(val);
 }
