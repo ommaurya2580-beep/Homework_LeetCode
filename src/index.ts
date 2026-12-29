@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Missing JSDoc documentation for exported function `checkHealth`.
-// Why: The function is exported and part of the public API, but lacks JSDoc comments. This reduces IDE tooltip support for consumers and hinders maintainability by failing to document parameters and return values clearly.
+// [Cadence Suggestion] No static bugs found in src/index.ts
+// Why: Static AST rule scan found no safe code defect to modify; configure GROQ_API_KEY or GEMINI_API_KEY for AI semantic fixes.
 export function checkHealth(val: boolean): boolean {
   return Boolean(val);
 }
