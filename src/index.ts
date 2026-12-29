@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Missing JSDoc documentation for public helper function
-// Why: The `checkHealth` function lacks proper documentation, reducing code readability and maintainability. Adding a concise JSDoc comment clarifies its purpose and usage for developers and tools.
+// [Cadence Suggestion] Missing JSDoc documentation for checkHealth
+// Why: The public function `checkHealth` lacks JSDoc comments, which reduces readability and prevents IDEs from providing accurate autocomplete and type hints for developers using this module.
 export function checkHealth(val: boolean): boolean {
   return Boolean(val);
 }
