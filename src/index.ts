@@ -1,5 +1,5 @@
-// [Cadence Suggestion] The function checkHealth uses unnecessary Boolean() coercion and lacks documentation, creating a risk that a non-boolean value bypasses TypeScript's type system at runtime and silently becomes true/false, masking upstream type errors. Additionally, the function is missing a JSDoc comment, which is considered a documentation gap in a strict maintenance context.
-// Why: Using Boolean(val) on something typed as boolean is redundant and can hide runtime type mismatches. A strict maintainer would prefer a direct return of val (or strict equality check) to fail fast on non-boolean inputs, and the function should be documented with JSDoc for clarity and tooling support.
+// [Cadence Suggestion] No static bugs found in src/index.ts
+// Why: Static AST rule scan found no safe code defect to modify; configure GROQ_API_KEY or GEMINI_API_KEY for AI semantic fixes.
 export function checkHealth(val: boolean): boolean {
   return Boolean(val);
 }
