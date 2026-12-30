@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Added strict runtime type checking to prevent silent coercion bugs in `checkHealth`.
-// Why: The previous implementation used `Boolean(val)`, which silently coerces truthy/falsy non-boolean values (e.g., `1`, `"false"`, `null` from dynamic contexts) into `true`/`false`. This masks upstream type errors and violates null-safety expectations for strict boolean health indicators, leading to unpredictable system states.
+// [Cadence Suggestion] The function checkHealth uses unnecessary Boolean() coercion and lacks documentation, creating a risk that a non-boolean value bypasses TypeScript's type system at runtime and silently becomes true/false, masking upstream type errors. Additionally, the function is missing a JSDoc comment, which is considered a documentation gap in a strict maintenance context.
+// Why: Using Boolean(val) on something typed as boolean is redundant and can hide runtime type mismatches. A strict maintainer would prefer a direct return of val (or strict equality check) to fail fast on non-boolean inputs, and the function should be documented with JSDoc for clarity and tooling support.
 export function checkHealth(val: boolean): boolean {
   return Boolean(val);
 }
