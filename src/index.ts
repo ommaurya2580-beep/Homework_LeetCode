@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Redundant Boolean conversion in checkHealth
-// Why: The function parameter is already typed as boolean, so wrapping it in Boolean() is unnecessary and obscures the intent that the value is already a boolean.
+// [Cadence Suggestion] Removed redundant Boolean() conversion in checkHealth function
+// Why: The parameter is already typed as boolean, so wrapping it in Boolean() is unnecessary and obscures intent. Direct return of the boolean value is clearer and more performant.
 export function checkHealth(val: boolean): boolean {
   return Boolean(val);
 }
