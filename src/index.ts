@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Fix return type annotation inconsistency
-// Why: The function checkHealth is annotated to return a boolean, but it returns Boolean(val), which evaluates to a boolean but may cause issues if val is a non-boolean non-primitive type. While type assertions are valid, cleaner and more direct checks without redundant conversion can lead to readability improvements.
+// [Cadence Suggestion] Redundant Boolean conversion in checkHealth
+// Why: The function parameter is already typed as boolean, so wrapping it in Boolean() is unnecessary and obscures the intent that the value is already a boolean.
 export function checkHealth(val: boolean): boolean {
   return Boolean(val);
 }
