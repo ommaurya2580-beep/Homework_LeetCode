@@ -1,5 +1,5 @@
-// [Cadence Suggestion] No static bugs found in src/index.ts
-// Why: Static AST rule scan found no safe code defect to modify; configure GROQ_API_KEY or GEMINI_API_KEY for AI semantic fixes.
+// [Cadence Suggestion] Redundant Boolean conversion in checkHealth
+// Why: The function checkHealth takes a boolean and returns Boolean(val), which is redundant since the input is already a boolean type.
 export function checkHealth(val: boolean): boolean {
   return Boolean(val);
 }
