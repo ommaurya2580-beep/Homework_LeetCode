@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Remove redundant Boolean() wrapper in checkHealth function
-// Why: The parameter 'val' is already typed as boolean, so wrapping it in Boolean() is unnecessary and reduces code clarity.
+// [Cadence Suggestion] Remove redundant Boolean() wrapper on already typed boolean parameter.
+// Why: The parameter 'val' is explicitly typed as boolean, making the Boolean() wrapper completely redundant and unnecessary.
 export function checkHealth(val: boolean): boolean {
   return Boolean(val);
 }
