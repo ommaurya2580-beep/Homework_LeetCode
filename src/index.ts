@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Found a unnecessary function in the entry file that serves no purpose and misleads consumers about the module's API.
-// Why: The exported `checkHealth` function is a trivial no-op that just wraps a boolean in `Boolean()` (which is redundant). In a file named `src/index.ts`, which is typically the public API of a package, this creates a confusing/misleading API surface. It is not a shared utility, has no tests referencing it in vision, and risks being confused with an actual health-check utility or a feature flag. It should be removed.
+// [Cadence Suggestion] No static bugs found in src/index.ts
+// Why: Static AST rule scan found no safe code defect to modify; configure GROQ_API_KEY or GEMINI_API_KEY for AI semantic fixes.
 export function checkHealth(val: boolean): boolean {
   return Boolean(val);
 }
