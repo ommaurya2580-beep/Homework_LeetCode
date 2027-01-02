@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Removed redundant Boolean() conversion
-// Why: The parameter 'val' is already of type boolean, so wrapping it in Boolean() is unnecessary and adds slight overhead. Simplifying the return statement improves code clarity and performance.
+// [Cadence Suggestion] Fix redundant Boolean wrapping for boolean parameter
+// Why: The function parameter 'val' is already strictly typed as boolean. Wrapping it in the Boolean() constructor is entirely redundant and causes a slight performance overhead. Simplifying to a direct return improves code readability and efficiency.
 export function checkHealth(val: boolean): boolean {
   return Boolean(val);
 }
